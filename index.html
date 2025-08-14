@@ -1,0 +1,114 @@
+
+# Let's take the extracted text from the PDF and create a simple HTML resume (index.html file)
+resume_html = """
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chimdi Uche-Eni - Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        header p {
+            font-size: 1rem;
+            color: #666;
+        }
+        section {
+            margin-top: 20px;
+        }
+        section h2 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+            color: #444;
+        }
+        .job, .education-item {
+            margin-bottom: 15px;
+        }
+        .job h3, .education-item h3 {
+            margin: 0;
+            color: #222;
+        }
+        .job p, .education-item p {
+            margin: 3px 0;
+            color: #555;
+        }
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Chimdi Uche-Eni</h1>
+            <p>20a Ologun Street, Oke-Ire, Ogba, Lagos State | 07089002973 | chimdiucheeni@gmail.com</p>
+        </header>
+
+        <section>
+            <h2>Profile</h2>
+            <p>Dynamic and visionary professional known for transforming consumer experiences and propelling the technology industry’s unheard-of growth. Ability to combine technical proficiency with a strong desire for perfection has allowed to redefine the expectations for customer service, repair craftsmanship, and marketing creativity. Natural ability to handle complexity and foresee industry trends helps create creative solutions that take businesses to new heights of achievement. Dedicated to providing nothing less than the best, and do the best in high-stress situations and motivate people to go above and beyond industry standards. Definitely ready to leave a lasting impact on the technological landscape, influencing the direction of market innovation and customer interaction going forward. A trailblazer in every way.</p>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+            <div class="job">
+                <h3>Customer Service Representative, Marketing Manager</h3>
+                <p><em>Mr. Chris Repair Shop | 07/2019 - 11/2023</em></p>
+                <ul>
+                    <li>Resolved customer issues effectively, using strong interpersonal skills and conflict resolution techniques.</li>
+                    <li>Handled customer complaints, providing appropriate solutions to guarantee positive outcomes.</li>
+                    <li>Assisted customers with varying questions using product knowledge and service expertise.</li>
+                    <li>Maintained excellent client satisfaction by providing in-depth support.</li>
+                    <li>Spearheaded customer service operations, ensuring unparalleled satisfaction and retention levels.</li>
+                    <li>Leveraged expert technical skills to diagnose and repair a wide range of phone and laptop issues.</li>
+                    <li>Established a strong online presence through social media and digital marketing channels.</li>
+                    <li>Demonstrated exceptional emotional management skills and task completion efficiency.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul>
+                <li>Proficiency in MS Word and advanced technical skills in phone and laptop repair.</li>
+                <li>Strong analytical abilities and keen attention to detail.</li>
+                <li>Skilled in influencing and communication, fostering positive relationships.</li>
+                <li>Adaptability and flexibility in diverse work environments.</li>
+                <li>Outstanding communication and interpersonal skills.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>University of Nigeria</h3>
+                <p>Bachelor’s in Psychology | Nsukka, Enugu | 2019 - 2023</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+"""
